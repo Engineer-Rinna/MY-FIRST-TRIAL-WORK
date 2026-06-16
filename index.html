@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn HTML through the inspiring story of Rinnah MG – bestselling author, successful lady, and my amazing girlfriend. Covers all major HTML topics: headings, lists, tables, forms, semantic tags, multimedia, and more.">
+  <title>Rinnah MG | Author • Girlfriend • Success Story | HTML Mastery Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Zero CSS — pure HTML document for learning CSS later. All sub-topics of HTML are demonstrated. -->
+</head>
+<body>
+
+  <!-- ========== HEADER & BRANDING ========== -->
+  <header>
+    <h1>✨ Rinnah MG </h1>
+    <p><strong>Bestselling Author | Visionary Storyteller | My incredible girlfriend</strong></p>
+    <p>Welcome to the <abbr title="HyperText Markup Language">HTML</abbr> showcase — every element you need to master before styling with CSS.</p>
+    <hr>
+  </header>
+
+  <!-- ========== NAVIGATION (links & anchors) ========== -->
+  <nav>
+    <h2>📚 Jump to section</h2>
+    <ul>
+      <li><a href="#bio">About Rinnah</a></li>
+      <li><a href="#books">Books & genres</a></li>
+      <li><a href="#awards">Awards table</a></li>
+      <li><a href="#facts">Fun facts & details</a></li>
+      <li><a href="#progress">Writing progress</a></li>
+      <li><a href="#contact">Contact form</a> (all HTML form controls)</li>
+    </ul>
+    <hr>
+  </nav>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ********** SECTION 1: AUTHOR BIO + IMAGE (figure/figcaption) ********** -->
+    <section id="bio">
+      <h2>📖 About Rinnah MG — my girlfriend & literary powerhouse</h2>
+      <figure>
+        <!-- decorative placeholder image (free stock portrait) -->
+
+       <img src="rinna21.jpg" alt="rinna" width="200">
+        <figcaption><em>Rinnah MG — "Stories that heal, inspire and ignite change."</em></figcaption>
+      </figure>
+      <p>Rinnah MG is a <strong>multi-award-winning author</strong>, a <em>successful entrepreneur</em>, and the most inspiring person in my life — my girlfriend. She has penned <mark>7 bestselling novels</mark> and <strong>2 life-transforming non‑fiction books</strong>. Her work bridges cultures, empowers women, and redefines modern African fantasy.</p>
+      <p>Her debut novel <cite>"Echoes of the Savannah"</cite> spent <strong>26 weeks</strong> on the national bestseller list. When she’s not writing, Rinnah mentors young writers and advocates for literacy. <q>Your voice is your superpower</q> — that’s her mantra.</p>
+      <blockquote>
+        "Writing saved me. Now I write to save others. Every word is a step toward freedom." <br> — <strong>Rinnah MG</strong>, interview with <cite>The Creative Pen</cite>
+      </blockquote>
+      <p><time datetime="2025-04-15">April 15, 2025</time> — Her upcoming novel <em>"Wings of Resilience"</em> is already receiving rave reviews.</p>
+      <hr>
+    </section>
+
+    <!-- ********** SECTION 2: BOOKS (definition list, unordered list, table) ********** -->
+    <section id="books">
+      <h2>📚 Bestselling books & literary work</h2>
+      <p><strong>Genres:</strong> Fantasy, Self-development, Magical Realism, Romance.</p>
+      
+      <h3>📖 Series & standalones (definition list example)</h3>
+      <dl>
+        <dt><strong>🔸 The Savannah Souls trilogy</strong></dt>
+        <dd>Epic fantasy rooted in African mythology — <em>Book 1: Echoes of the Savannah</em>, <em>Book 2: Rivers of Whispers</em>, <em>Book 3: Dawn of the Lioness</em>.</dd>
+        <dt><strong>🔸 Non-fiction bestseller</strong></dt>
+        <dd><cite>The Grit Within</cite> — a guide to resilience, creativity, and finding your purpose.</dd>
+        <dt><strong>🔸 Upcoming 2025 release</strong></dt>
+        <dd><cite>Wings of Resilience</cite> — a powerful story of courage, family, and self-discovery.</dd>
+      </dl>
+
+      <h3>📋 Table of published works (HTML table with thead, tbody)</h3>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption><strong>Rinnah MG's selected bibliography</strong></caption>
+        <thead>
+          <tr><th>Title</th><th>Genre</th><th>Year</th><th>Award status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Echoes of the Savannah</td><td>Fantasy</td><td>2020</td><td>🏆 Gold Medal, National Book Awards</td></tr>
+          <tr><td>The Grit Within</td><td>Self-help</td><td>2021</td><td>⭐ Bestseller (12 weeks)</td></tr>
+          <tr><td>Rivers of Whispers</td><td>Magical Realism</td><td>2022</td><td>📖 Shortlisted, African Literary Prize</td></tr>
+          <tr><td>Dawn of the Lioness</td><td>Fantasy</td><td>2023</td><td>🏅 Readers' Choice Gold</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4" align="center">✨ Total copies sold worldwide: <strong>over 1.2 million</strong> ✨</td></tr>
+        </tfoot>
+      </table>
+
+      <h3>🏷️ Favorite book genres (unordered list)</h3>
+      <ul>
+        <li>Speculative fiction & Africanfuturism</li>
+        <li>Memoirs & personal development</li>
+        <li>Poetry collections (she writes poems too!)</li>
+      </ul>
+
+      <h3>📅 Writing routine (ordered list)</h3>
+      <ol>
+        <li>Morning freewriting (5am – 6:30am)</li>
+        <li>Research & plotting (9am – 11am)</li>
+        <li>Afternoon editing & client mentoring</li>
+        <li>Evening reading & journaling</li>
+      </ol>
+      <hr>
+    </section>
+
+    <!-- ********** SECTION 3: AWARDS & RECOGNITION (Table, abbr, meter) ********** -->
+    <section id="awards">
+      <h2>🏆 Awards & milestones (HTML table + meter + progress preview)</h2>
+      <table border="1" cellpadding="6">
+        <thead>
+          <tr><th>Award name</th><th>Year</th><th>Result</th><th>Impact <abbr title="Meter shows achievement level">📊</abbr></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>National Book Award (Fantasy)</td><td>2021</td><td><strong>Winner</strong></td><td><meter value="0.98" min="0" max="1">98% recognition</meter></td></tr>
+          <tr><td>African Literary Prize</td><td>2022</td><td>Shortlisted</td><td><meter value="0.85" min="0" max="1">85% acclaim</meter></td></tr>
+          <tr><td>Women in Literature Grant</td><td>2023</td><td>Recipient</td><td><meter value="1" min="0" max="1">Fully funded</meter></td></tr>
+        </tbody>
+      </table>
+      <p><strong>Reader satisfaction</strong> (average across platforms): <meter value="4.8" min="0" max="5">4.8 out of 5 stars</meter> ⭐⭐⭐⭐⭐</p>
+      <hr>
+    </section>
+
+    <!-- ********** SECTION 4: FUN FACTS (aside, details, summary, mark, time) ********** -->
+    <section id="facts">
+      <h2>💡 Fun facts & extra HTML goodies</h2>
+      <aside>
+        <h3>📌 Did you know?</h3>
+        <ul>
+          <li>Rinnah wrote her first short story at age <strong>9</strong> on a napkin.</li>
+          <li>She is a black belt in <abbr title="Brazilian Jiu-Jitsu">BJJ</abbr> — <mark>discipline meets creativity</mark>.</li>
+          <li>Her favorite writing snack is dark chocolate & ginger tea 🍫🍵</li>
+          <li>She <strong>personally illustrated</strong> the map for <cite>Dawn of the Lioness</cite>.</li>
+        </ul>
+      </aside>
+
+      <details>
+        <summary>📖 <strong>Behind the scenes: writing ritual (click to expand)</strong></summary>
+        <p>Rinnah begins every session with a 10-minute meditation, then lights a cinnamon candle. She uses the <kbd>typewriter sound</kbd> app to focus. <q>No distractions, just raw emotion,</q> she says. <strong>Latest progress:</strong> <time datetime="2026-02-01">February 2026</time> — she’s writing a secret poetry collection!</p>
+      </details>
+
+      <h3>📊 Upcoming novel progress (<code>&lt;progress&gt;</code> element)</h3>
+      <label>Writing progress for <cite>"Wings of Resilience"</cite>:</label>
+      <progress value="75" max="100">75% complete</progress> <span>75% — editing phase</span>
+
+      <h3>🎯 Sales milestone meter</h3>
+      <label>Annual goal (1.5M copies):</label>
+      <meter value="1.2" min="0" max="1.5">1.2 million sold</meter> <strong>1.2M / 1.5M</strong> — crushing it!
+      <hr>
+    </section>
+
+    <!-- ********** SECTION 5: CONTACT FORM (all major form elements) ********** -->
+    <section id="contact">
+      <h2>✍️ Get in touch with Rinnah's team — HTML form demo</h2>
+      <p>This form demonstrates: text, email, dropdown, radio buttons, checkboxes, textarea, fieldset, legend, reset & submit buttons.</p>
+      <form action="#" method="get">
+        <fieldset>
+          <legend><strong>📬 Fan & reader corner</strong></legend>
+          
+          <!-- text + email inputs -->
+          <label for="fullname">Full name: *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g., Maya K." required size="30"><br><br>
+          
+          <label for="email">Email address: *</label>
+          <input type="email" id="email" name="email" placeholder="reader@example.com" required><br><br>
+          
+          <!-- dropdown (select) with her books -->
+          <label for="favoriteBook">What's your favorite Rinnah MG book?</label>
+          <select id="favoriteBook" name="favoriteBook">
+            <option value="echoes">Echoes of the Savannah</option>
+            <option value="grit">The Grit Within</option>
+            <option value="rivers">Rivers of Whispers</option>
+            <option value="dawn">Dawn of the Lioness</option>
+            <option value="other">Other / upcoming release</option>
+          </select><br><br>
+          
+          <!-- radio buttons (genre preference) -->
+          <fieldset>
+            <legend><strong>Preferred genre to read</strong></legend>
+            <label><input type="radio" name="genre" value="fantasy"> Fantasy</label>
+            <label><input type="radio" name="genre" value="selfhelp"> Self-development</label>
+            <label><input type="radio" name="genre" value="poetry"> Poetry</label>
+            <label><input type="radio" name="genre" value="all"> All of the above</label>
+          </fieldset><br>
+          
+          <!-- checkbox group -->
+          <label><input type="checkbox" name="newsletter" value="yes" checked> Subscribe to Rinnah’s monthly newsletter (writing tips + giveaways)</label><br>
+          <label><input type="checkbox" name="events" value="yes"> Notify me about book signings / virtual events</label><br><br>
+          
+          <!-- textarea for messages -->
+          <label for="message">Your message or question for Rinnah:</label><br>
+          <textarea id="message" name="message" rows="4" cols="45" placeholder="Share your thoughts, ask about her journey, or just say hi..."></textarea><br><br>
+          
+          <!-- additional HTML input types: number & date (modern) -->
+          <label for="age">Your age (optional):</label>
+          <input type="number" id="age" name="age" min="13" max="120" step="1"><br><br>
+          
+          <label for="reviewDate">When did you read her book?</label>
+          <input type="date" id="reviewDate" name="reviewDate"><br><br>
+          
+          <!-- form buttons -->
+          <input type="submit" value="💌 Send message">
+          <input type="reset" value="🗑️ Clear form">
+        </fieldset>
+      </form>
+      <p><small><strong>Note:</strong> This is a demo HTML form (no backend). All fields showcase standard HTML form controls for learning.</small></p>
+      <hr>
+    </section>
+
+    <!-- ********** ADDITIONAL: address & external links ********** -->
+    <section>
+      <h3>🔗 Connect with Rinnah MG (external links & mailto)</h3>
+      <address>
+        ✉️ Official fan mail: <a href="mailto:fanmail@rinnahmg.com">fanmail@rinnahmg.com</a><br>
+        🌐 Website: <a href="#" target="_blank">www.rinnahmg.com</a> (coming soon) <br>
+        📱 Instagram: <a href="#" target="_blank">@RinnahWrites</a> • Goodreads: <a href="#">Rinnah MG profile</a>
+      </address>
+      <p><small>© 2026 — Proudly built as an HTML learning resource about my girlfriend, <strong>Rinnah MG</strong>, a truly successful author. No CSS used, so you can style everything later!</small></p>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER (semantic footer, small, nav again) ========== -->
+  <footer>
+    <hr>
+    <p><strong>📝 HTML subtopics covered in this page:</strong></p>
+    <ul>
+      <li>Semantic elements: header, nav, main, section, article, aside, footer, figure, figcaption, details, summary, address.</li>
+      <li>Text formatting: headings (h1–h3), paragraphs, strong, em, mark, small, blockquote, q, cite, abbr, time, kbd, code.</li>
+      <li>Lists: unordered, ordered, definition list (dl/dt/dd).</li>
+      <li>Tables: basic table, thead, tbody, tfoot, caption, colspan attributes, meter inside table.</li>
+      <li>Forms: fieldset, legend, input types (text, email, number, date, radio, checkbox), select & option, textarea, buttons (submit/reset).</li>
+      <li>Media: images (img) with alt, progress, meter, figure/figcaption.</li>
+      <li>Hyperlinks: internal anchor, external dummy links, mailto, target="_blank".</li>
+      <li>Miscellaneous: hr, character entities, comments (<!-- -->), abbr, <q> inline quote.</li>
+    </ul>
+    <p>✨ Now it's YOUR turn to add CSS — make Rinnah's portfolio shine! ✨</p>
+    <nav>
+      <a href="#">Back to top ↑</a> &nbsp;|&nbsp;
+      <a href="#bio">Bio</a> &nbsp;|&nbsp;
+      <a href="#books">Books</a> &nbsp;|&nbsp;
+      <a href="#contact">Contact</a>
+    </nav>
+    <p><small>Built with pure HTML — every tag is an opportunity to learn CSS layout, colors, fonts and animations.</small></p>
+  </footer>
+
+  <!-- no CSS, no inline style, no style block — clean HTML for learning purposes -->
+</body>
+</html>
